@@ -7,6 +7,6 @@ alt="KochiOrgBook Development Environment setup" width="100" height="100" border
 
 
  
-<a href="https://github.com/EtricKombat/KOBDevOps/blob/master/KOB-02-Sept-2019 " target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/01/Idea_Bulb_animated.gif" 
+<a href="https://github.com/EtricKombat/KOBDevOps/blob/master/KOB-02-Sept-2019" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/01/Idea_Bulb_animated.gif" 
 alt="file " width="100" height="100" border="100" /></a>
 Download Script
