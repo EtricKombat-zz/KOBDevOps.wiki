@@ -1,7 +1,13 @@
 ---
-# _**KOB LOGO**_
+# KOB  
+### make sure to click on each of the images
 ____
-![KOB LOGO](https://github.com/EtricKombat/KOBDevOps/blob/master/KOB.jpeg)
+
+
+
+<a href="https://github.com/hyperledgerkochi/KochiOrgBook/wiki " target="_blank"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOB.jpeg" 
+alt="KochiOrgBook Development Environment setup" width="300" height="300" border="300" /></a>  
+## about KOB : 
 ____
 ---
 <a href="https://asciinema.org/a/fNOAVTnA9bcK2tACMlzTsyS9z?t=19 " target="_blank"><img src="https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif" 
