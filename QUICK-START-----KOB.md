@@ -1,6 +1,6 @@
 ---
-# KOB  
-### make sure to click on each of the images
+# KOB  [KochiOrgBook Project - IceBreaker]
+make sure to click on each of the images
 ____
 
 
