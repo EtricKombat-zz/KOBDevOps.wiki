@@ -29,7 +29,7 @@ alt="file " width="100" height="100" border="100" /></a>
 
 ---
 
-<a href="https://github.com/hyperledgerkochi/KochiOrgBook/wiki/Video-for-Reference-(Environment-Setup-) " target="_blank"><img src="https://media.giphy.com/media/bxZUJhtAMmOnm/giphy.gif" 
+<a href="https://github.com/hyperledgerkochi/KochiOrgBook/wiki/Video-for-Reference-(Environment-Setup-)" target="_blank"><img src="https://media.giphy.com/media/bxZUJhtAMmOnm/giphy.gif" 
 alt="file " width="100" height="100" border="100" /></a>
 ## ISSUES: 
 ---
