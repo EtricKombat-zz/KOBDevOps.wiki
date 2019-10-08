@@ -6,8 +6,8 @@ please click on the picture for playback
 
 Commands used ->
 
-apt-get update -y
-apt-get upgrade -y
+* apt-get update -y
+* apt-get upgrade -y
 
 ---
 
@@ -16,13 +16,18 @@ apt-get upgrade -y
 please click on the picture for playback
 
 Commands used ->
-apt install git -y
-git --version
+* apt install git -y
+* git --version
 
 ---
-[![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
+[![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/N53bNXwq0auE79NOSSKaOf8a5)
 # Python Installation (asciinema playback)
 please click on the picture for playback
+
+* apt install software-properties-common -y
+* sudo -E add-apt-repository ppa:ubuntu-toolchain-r/ppa
+* apt install Python3.7 -y
+
 ---
 [![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # Docker Installation (asciinema playback)
