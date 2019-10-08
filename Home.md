@@ -4,11 +4,21 @@
 # Ubuntu 18.04 LTS update / upgrade (asciinema playback)
 please click on the picture for playback
 
+Commands used ->
+
+apt-get update -y
+apt-get upgrade -y
+
 ---
 
-[![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
+[![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w)
 # Git Installation (asciinema playback)
 please click on the picture for playback
+
+Commands used ->
+apt install git -y
+git --version
+
 ---
 [![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # Python Installation (asciinema playback)
