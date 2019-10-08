@@ -4,10 +4,13 @@
 # Ubuntu 18.04 LTS update / upgrade (asciinema playback)
 please click on the picture for playback
 
-Commands used ->
 
-* apt-get update -y
-* apt-get upgrade -y
+<table>
+ <tr><th>Commands : </th></tr>
+ <tr><td>apt-get update -y</td><</tr>
+ <tr><td>apt-get upgrade -y</td><</tr>
+ </table>
+
 
 ---
 
@@ -15,47 +18,54 @@ Commands used ->
 # Git Installation (asciinema playback)
 please click on the picture for playback
 
-Commands used ->
-* apt install git -y
-* git --version
+<table>
+ <tr><th>Commands : </th></tr>
+ <tr><td>apt install git -y</td><</tr>
+ <tr><td>git --version</td><</tr>
+ </table>
+
 
 ---
 [![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/N53bNXwq0auE79NOSSKaOf8a5)
 # Python Installation (asciinema playback)
 please click on the picture for playback
 
-Commands used ->
-
-* apt install software-properties-common -y
-* sudo -E add-apt-repository ppa:ubuntu-toolchain-r/ppa
-* apt install Python3.7 -y
+<table>
+ <tr><th>Commands : </th></tr>
+ <tr><td>apt install software-properties-common -y</td><</tr>
+ <tr><td>sudo -E add-apt-repository ppa:ubuntu-toolchain-r/ppa</td><</tr>
+<tr><td>apt install Python3.7 -y</td><</tr>
+ </table>
 
 ---
 [![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/n9GJZd2QQ4aKK0bqXD5Q0eiOc)
 # Docker Installation (asciinema playback)
 please click on the picture for playback
 
-Commands used ->
+<table>
+ <tr><th>Docker - Commands : </th></tr>
+ <tr><td>sudo apt-get remove docker docker-engine docker-ce docker-ce-cli docker.io</td><</tr>
+ <tr><td>apt-get update -y</td><</tr>
+<tr><td>apt install docker.io</td><</tr>
+<tr><td>systemctl start docker</td><</tr>
+<tr><td>systemctl enable docker</td><</tr>
+ <tr><td>apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common -y</td><</tr>
+ <tr><td>curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -</td><</tr>
+ <tr><td>apt-key fingerprint 0EBFCD88</td><</tr>
+ <tr><td>lsb_release -cs</td><</tr>
+ <tr><td>add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu  $(lsb_release -cs) stable"</td><</tr>
+ <tr><td>apt-get update -y</td><</tr>
+<tr><td>apt-get install docker-ce docker-ce-cli containerd.io -y</td><</tr>
+<tr><td>docker run hello-world</td><</tr>
+<tr><th>Docker Compose - Commands : </th></tr>
+<tr><td>curl -L "https://github.com/docker/compose/releases/download/1.24.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose</td><</tr>
+<tr><td>chmod +x /usr/local/bin/docker-compose</td><</tr>
+<tr><td>docker --version</td><</tr>
+<tr><td>docker-compose --version</td><</tr>
+<tr><td>rm -rf /root/.docker/config.json</td><</tr>
+<tr><td>docker login</td><</tr>
+</table>
 
-* sudo apt-get remove docker docker-engine docker-ce docker-ce-cli docker.io
-* apt-get update -y
-* apt install docker.io
-* systemctl start docker
-* systemctl enable docker
-* apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common -y
-* curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-* apt-key fingerprint 0EBFCD88
-* lsb_release -cs
-* add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu  $(lsb_release -cs) stable"
-* apt-get update -y
-* apt-get install docker-ce docker-ce-cli containerd.io -y
-* docker run hello-world
-* curl -L "https://github.com/docker/compose/releases/download/1.24.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
-* chmod +x /usr/local/bin/docker-compose
-* docker --version
-* docker-compose --version
-* rm -rf /root/.docker/config.json
-* docker login
 
 ---
 [![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
