@@ -3,13 +3,11 @@
 [![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # Ubuntu 18.04 LTS update / upgrade (asciinema playback)
 please click on the picture for playback
-
-
 <table>
- <tr><th>Commands : </th></tr>
- <tr><td>apt-get update -y</td><</tr>
- <tr><td>apt-get upgrade -y</td><</tr>
- </table>
+<tr><th>Commands : </th></tr>
+<tr><td>apt-get update -y</td><</tr>
+<tr><td>apt-get upgrade -y</td><</tr>
+</table>
 
 
 ---
