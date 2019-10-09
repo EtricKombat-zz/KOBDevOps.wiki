@@ -137,7 +137,7 @@ please click on the picture for playback
 <a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a>
 
 
-[![asciicast]()]
+
 
 # KOB - Build (asciinema playback)
 please click on the picture for playback
@@ -155,10 +155,14 @@ please click on the picture for playback
 </table>
 ---
 
-[![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
+
 # D-Flow -Build (asciinema playback)
 please click on the picture for playback
          
+<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/von.gif" width="300"/></a>
+
+<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a>
+
 
 <table>
 <tr><th>Green Light Build - Commands : </th></tr>
@@ -174,7 +178,7 @@ please click on the picture for playback
 </table>
 ---
 
-VIDEO Liberary
+VIDEO Liberary (test)
 <table>
-<tr><th>Green Light Build - Commands : </th></tr>
-<tr><td>mkdir -p /home/KOB</td></tr>
+<tr><th>Green Light Build - Commands : </th><th>Blue Light Build - Commands : </th></tr>
+<tr><td>mkdir -p /home/KOB</td><td>mkdir -p /home/KOB</td></tr>
