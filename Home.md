@@ -35,7 +35,7 @@ please click on the picture for playback
  </table>
 
 ---
-[![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/n9GJZd2QQ4aKK0bqXD5Q0eiOc)
+[![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/docker.gif)](https://asciinema.org/a/n9GJZd2QQ4aKK0bqXD5Q0eiOc)
 # Docker Installation (asciinema playback)
 please click on the picture for playback
 
