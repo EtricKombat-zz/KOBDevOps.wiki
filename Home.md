@@ -88,7 +88,7 @@ please click on the picture for playback
 
 ---
 
-[![asciicast](https://github.com/EtricKombat/KOBDevOps/upload/master/KOBDevOps/docs/assets/von.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
+[![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/von.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # VON network - Build (asciinema playback)
 please click on the picture for playback
 
