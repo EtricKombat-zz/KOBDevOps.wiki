@@ -107,7 +107,7 @@ please click on the picture for playback
 [![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # KOB - Build (asciinema playback)
 please click on the picture for playback
-
+<table>
 <tr><th>KOB Build - Commands : </th></tr>
 <tr><td>apt-get -y install build-essential nghttp2 libnghttp2-dev libssl-dev npm</td></tr>
 <tr><td>mkdir -p /home/KOB</td></tr>
@@ -118,21 +118,14 @@ please click on the picture for playback
 <tr><td>mv s2i sti /usr/local/bin/</td></tr>
 <tr><td>/home/KOB/TheOrgBook/docker/manage rm </td></tr>
 <tr><td>/home/KOB/TheOrgBook/docker/manage build</td></tr>
-
+</table>
 ---
 [![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # D-Flow -Build (asciinema playback)
 please click on the picture for playback
-
-
+         
 	
-   
-	
-        
-    
-        
-	
-
+<table>
 <tr><th>Green Light Build - Commands : </th></tr>
 <tr><td>apt-get -y install build-essential nghttp2 libnghttp2-dev libssl-dev npm</td></tr>
 <tr><td>mkdir -p /home/KOB</td></tr>
@@ -143,4 +136,5 @@ please click on the picture for playback
 <tr><td>mv s2i sti /usr/local/bin/</td></tr>
 <tr><td>/home/KOB/greenlight/docker/manage rm </td></tr>
 <tr><td>/home/KOB/greenlight/docker/manage build </td></tr>
+</table>
 ---
