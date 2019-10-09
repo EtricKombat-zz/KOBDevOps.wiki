@@ -84,11 +84,12 @@ please click on the picture for playback
 
 ---
 
-<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/docker.gif" width="300"/></a>
+<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/NPM.jpeg" width="300"/></a>
 
 <a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a>
 
-[![asciicast]()]()
+
+
 # NPM Installation (asciinema playback)
 please click on the picture for playback
 <table>
@@ -111,7 +112,11 @@ please click on the picture for playback
 
 ---
 
-[![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/von.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
+<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/von.gif" width="300"/></a>
+
+<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a>
+
+
 # VON network - Build (asciinema playback)
 please click on the picture for playback
 
@@ -126,7 +131,14 @@ please click on the picture for playback
 </table>
 
 ---
-[![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/KOB.jpeg)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
+
+<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/KOB.jpeg" width="300"/></a>
+
+<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a>
+
+
+[![asciicast]()]
+
 # KOB - Build (asciinema playback)
 please click on the picture for playback
 <table>
@@ -161,3 +173,8 @@ please click on the picture for playback
 <tr><td>/home/KOB/greenlight/docker/manage build </td></tr>
 </table>
 ---
+
+VIDEO Liberary
+<table>
+<tr><th>Green Light Build - Commands : </th></tr>
+<tr><td>mkdir -p /home/KOB</td></tr>
