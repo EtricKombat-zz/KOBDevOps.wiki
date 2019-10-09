@@ -23,7 +23,7 @@ please click on the picture for playback
 
 
 ---
-[![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/Python1.gif)](https://asciinema.org/a/N53bNXwq0auE79NOSSKaOf8a5)
+[![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/Python2.gif)](https://asciinema.org/a/N53bNXwq0auE79NOSSKaOf8a5)
 # Python Installation (asciinema playback)
 please click on the picture for playback
 
@@ -103,7 +103,7 @@ please click on the picture for playback
 </table>
 
 ---
-[![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
+[![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/KOB.jpeg)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # KOB - Build (asciinema playback)
 please click on the picture for playback
 <table>
