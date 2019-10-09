@@ -65,7 +65,7 @@ please click on the picture for playback
 
 
 ---
-[![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
+[![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/NPM.jpeg)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # NPM Installation (asciinema playback)
 please click on the picture for playback
 <table>
@@ -88,7 +88,7 @@ please click on the picture for playback
 
 ---
 
-[![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
+[![asciicast](https://github.com/EtricKombat/KOBDevOps/upload/master/KOBDevOps/docs/assets/von.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # VON network - Build (asciinema playback)
 please click on the picture for playback
 
