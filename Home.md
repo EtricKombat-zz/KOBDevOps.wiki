@@ -1,5 +1,8 @@
 
-[![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/Ubuntu_16.04_LTS_Starting.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
+<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/Ubuntu_16.04_LTS_Starting.gif" width="300"/></a>
+
+<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a>
+
 # Ubuntu 18.04 LTS update / upgrade (asciinema playback)
 please click on the picture for playback
 <table>
@@ -11,7 +14,12 @@ please click on the picture for playback
 
 ---
 
-[![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/git.gif)](https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w)
+<a href="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/git.gif" width="300"/></a>
+
+<a href="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w?autoplay=1"><img src="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w.png" width="300"/></a>
+
+
+
 # Git Installation (asciinema playback)
 please click on the picture for playback
 
@@ -23,7 +31,12 @@ please click on the picture for playback
 
 
 ---
-[![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/Python2.gif)](https://asciinema.org/a/N53bNXwq0auE79NOSSKaOf8a5)
+
+<a href="https://asciinema.org/a/N53bNXwq0auE79NOSSKaOf8a5?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/Python2.gif" width="300"/></a>
+
+<a href="https://asciinema.org/a/N53bNXwq0auE79NOSSKaOf8a5?autoplay=1"><img src="https://asciinema.org/a/N53bNXwq0auE79NOSSKaOf8a5.png" width="300"/></a>
+
+
 # Python Installation (asciinema playback)
 please click on the picture for playback
 
@@ -35,7 +48,12 @@ please click on the picture for playback
  </table>
 
 ---
-[![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/docker.gif)](https://asciinema.org/a/n9GJZd2QQ4aKK0bqXD5Q0eiOc)
+
+<a href="https://asciinema.org/a/n9GJZd2QQ4aKK0bqXD5Q0eiOc?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/docker.gif" width="300"/></a>
+
+<a href="https://asciinema.org/a/n9GJZd2QQ4aKK0bqXD5Q0eiOc?autoplay=1"><img src="https://asciinema.org/a/n9GJZd2QQ4aKK0bqXD5Q0eiOc.png" width="300"/></a>
+
+
 # Docker Installation (asciinema playback)
 please click on the picture for playback
 
@@ -65,7 +83,12 @@ please click on the picture for playback
 
 
 ---
-[![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/NPM.jpeg)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
+
+<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/docker.gif" width="300"/></a>
+
+<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a>
+
+[![asciicast]()]()
 # NPM Installation (asciinema playback)
 please click on the picture for playback
 <table>
