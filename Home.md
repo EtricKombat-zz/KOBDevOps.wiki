@@ -1,7 +1,14 @@
+<table>
+<tr><th>Ubuntu Installation </th><th>Ubuntu Update playback</th></tr>
+<tr><td><a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/Ubuntu_16.04_LTS_Starting.gif" width="300"/></a></td><td><a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a></td></tr>
+</table>
 
-<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/Ubuntu_16.04_LTS_Starting.gif" width="300"/></a>
 
-<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a>
+
+
+
+
+
 
 # Ubuntu 18.04 LTS update / upgrade (asciinema playback)
 please click on the picture for playback
@@ -178,7 +185,4 @@ please click on the picture for playback
 </table>
 ---
 
-VIDEO Liberary (test)
-<table>
-<tr><th>Green Light Build - Commands : </th><th>Blue Light Build - Commands : </th></tr>
-<tr><td><a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/von.gif" width="300"/></a></td><td><a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a></td></tr>
+
