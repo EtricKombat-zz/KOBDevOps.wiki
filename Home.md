@@ -1,5 +1,4 @@
 
-
 [![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/Ubuntu_16.04_LTS_Starting.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # Ubuntu 18.04 LTS update / upgrade (asciinema playback)
 please click on the picture for playback
@@ -12,7 +11,7 @@ please click on the picture for playback
 
 ---
 
-[![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w)
+[![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/git.gif)](https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w)
 # Git Installation (asciinema playback)
 please click on the picture for playback
 
