@@ -1,6 +1,6 @@
 
 
-[![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
+[![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/Ubuntu_16.04_LTS_Starting.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # Ubuntu 18.04 LTS update / upgrade (asciinema playback)
 please click on the picture for playback
 <table>
@@ -24,7 +24,7 @@ please click on the picture for playback
 
 
 ---
-[![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/N53bNXwq0auE79NOSSKaOf8a5)
+[![asciicast](https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/Python.gif)](https://asciinema.org/a/N53bNXwq0auE79NOSSKaOf8a5)
 # Python Installation (asciinema playback)
 please click on the picture for playback
 
