@@ -107,8 +107,40 @@ please click on the picture for playback
 [![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # KOB - Build (asciinema playback)
 please click on the picture for playback
+
+<tr><th>KOB Build - Commands : </th></tr>
+<tr><td>apt-get -y install build-essential nghttp2 libnghttp2-dev libssl-dev npm</td></tr>
+<tr><td>mkdir -p /home/KOB</td></tr>
+<tr><td>cd /home/KOB</td></tr>
+<tr><td>git clone https://github.com/hyperledgerkochi/TheOrgBook.git</td></tr>
+<tr><td>wget https://github.com/openshift/source-to-image/releases/download/v1.1.14/source-to-image-v1.1.14-874754de-linux-amd64.tar.gz</td></tr>
+<tr><td>tar -xvzf source-to-image-v1.1.14-874754de-linux-amd64.tar.gz</td></tr>
+<tr><td>mv s2i sti /usr/local/bin/</td></tr>
+<tr><td>/home/KOB/TheOrgBook/docker/manage rm </td></tr>
+<tr><td>/home/KOB/TheOrgBook/docker/manage build</td></tr>
+
 ---
 [![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # D-Flow -Build (asciinema playback)
 please click on the picture for playback
+
+
+	
+   
+	
+        
+    
+        
+	
+
+<tr><th>Green Light Build - Commands : </th></tr>
+<tr><td>apt-get -y install build-essential nghttp2 libnghttp2-dev libssl-dev npm</td></tr>
+<tr><td>mkdir -p /home/KOB</td></tr>
+<tr><td>cd /home/KOB</td></tr>
+<tr><td>git clone https://github.com/hyperledgerkochi/greenlight.git	</td></tr>
+<tr><td>wget https://github.com/openshift/source-to-image/releases/download/v1.1.14/source-to-image-v1.1.14-874754de-linux-amd64.tar.gz</td></tr>
+<tr><td>tar -xvzf source-to-image-v1.1.14-874754de-linux-amd64.tar.gz</td></tr>
+<tr><td>mv s2i sti /usr/local/bin/</td></tr>
+<tr><td>/home/KOB/greenlight/docker/manage rm </td></tr>
+<tr><td>/home/KOB/greenlight/docker/manage build </td></tr>
 ---
