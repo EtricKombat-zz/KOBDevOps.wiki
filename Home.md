@@ -138,13 +138,20 @@ please click on the picture for playback
 
 ---
 
-<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/von.gif" width="300"/></a>
 
-<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a>
+
+
 
 
 # VON network - Build (asciinema playback)
 please click on the picture for playback
+
+<table>
+<tr><th>VONInstallation </th><th>NPM playback</th></tr>
+<tr><td><a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/von.gif" width="300"/></a>
+</td><td><a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a></td></tr>
+</table>
+
 
 <table>
 <tr><th>VON Network Build - Commands : </th></tr>
@@ -158,14 +165,18 @@ please click on the picture for playback
 
 ---
 
-<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/KOB.jpeg" width="300"/></a>
-
-<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a>
-
 
 
 
 # KOB - Build (asciinema playback)
+<table>
+<tr><th>VONInstallation </th><th>NPM playback</th></tr>
+<tr><td><a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/KOB.jpeg" width="300"/></a>
+
+</td><td><a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a></td></tr>
+</table>
+
+
 please click on the picture for playback
 <table>
 <tr><th>KOB Build - Commands : </th></tr>
@@ -184,10 +195,14 @@ please click on the picture for playback
 
 # D-Flow -Build (asciinema playback)
 please click on the picture for playback
-         
-<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/von.gif" width="300"/></a>
 
-<a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a>
+<table>
+<tr><th>Green Installation </th><th>playback</th></tr>
+<tr><td><a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/von.gif" width="300"/></a>
+
+</td><td><a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a></td></tr>
+</table>
+         
 
 
 <table>
@@ -202,6 +217,8 @@ please click on the picture for playback
 <tr><td>/home/KOB/greenlight/docker/manage rm </td></tr>
 <tr><td>/home/KOB/greenlight/docker/manage build </td></tr>
 </table>
+
+
 ---
 
 
