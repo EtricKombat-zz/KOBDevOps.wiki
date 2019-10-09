@@ -92,6 +92,17 @@ please click on the picture for playback
 [![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # VON network - Build (asciinema playback)
 please click on the picture for playback
+
+<table>
+<tr><th>VON Network Build - Commands : </th></tr>
+<tr><td>apt-get -y install build-essential nghttp2 libnghttp2-dev libssl-dev</td></tr>
+<tr><td>mkdir -p /home/KOB</td></tr>
+<tr><td>cd /home/KOB</td></tr>
+<tr><td>git clone https://github.com/hyperledgerkochi/von-network.git</td></tr>
+<tr><td>/home/KOB/von-network/manage rm</td></tr>
+<tr><td>/home/KOB/von-network/manage build</td></tr>
+</table>
+
 ---
 [![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # KOB - Build (asciinema playback)
