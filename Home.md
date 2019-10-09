@@ -69,7 +69,26 @@ please click on the picture for playback
 [![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # NPM Installation (asciinema playback)
 please click on the picture for playback
+<table>
+<tr><th>NPM - Commands : </th></tr>
+<tr><td>npm config rm proxy</td></tr>
+<tr><td>npm config rm proxy --global</td></tr>
+<tr><td>npm config rm https-proxy</td></tr>
+<tr><td>npm config rm https-proxy --global</td></tr>
+<tr><td>npm config rm registry</td></tr>
+<tr><td>npm cache clean</td></tr>
+<tr><td>sudo apt-get remove nodejs nodejs-dev node-gyp libssl1.0-dev npm</td></tr>
+<tr><td>sudo apt-get install nodejs nodejs-dev node-gyp libssl1.0-dev npm</td></tr>
+<tr><td>npm config set https-proxy http://${uname}:${pword}@${prox}:${port}--global</td></tr>
+<tr><td>npm config set https-proxy http://${uname}:${pword}@${prox}:${port}</td></tr>
+<tr><td>npm config set proxy http://${uname}:${pword}@${prox}:${port}--global</td></tr>
+<tr><td>npm config set proxy http://${uname}:${pword}@${prox}:${port}</td></tr>
+<tr><td>npm config set registry http://registry.npmjs.org</td></tr>
+<tr><td>npm config set strict-ssl false</td></tr>
+</table>
+
 ---
+
 [![asciicast](https://media.giphy.com/media/JmJMzlXOiI0dq/giphy.gif)](https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7)
 # VON network - Build (asciinema playback)
 please click on the picture for playback
