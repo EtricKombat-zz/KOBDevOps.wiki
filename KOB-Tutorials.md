@@ -5,7 +5,7 @@ ____
 
 
 
-<a href="https://github.com/hyperledgerkochi/KochiOrgBook/wiki " target="_blank"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/KOBDevOps/docs/assets/KOB-Logo.jpeg" 
+<a href="https://github.com/hyperledgerkochi/KochiOrgBook/wiki " target="_blank"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/KOB-Logo.jpeg" 
 alt="KochiOrgBook Development Environment setup" width="300" height="300" border="300" /></a>  
 ## about KOB : 
 ____
