@@ -43,7 +43,7 @@ please click on the picture for playback
 
 <table>
 <tr><th>Git Installation </th><th>Git Installation playback</th></tr>
-<tr><td><a href="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/git.gif" width="300"/></a></td><td><a href="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w?autoplay=1"><img src="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w.png" width="300"/></a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=ZMgLZUYd8Cw?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/git.gif" width="300"/></a></td><td><a href="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w?autoplay=1"><img src="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w.png" width="300"/></a></td></tr>
 </table>
 
 
