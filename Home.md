@@ -10,9 +10,19 @@ please click on the picture for playback
 
 <table>
 <tr><th>Commands : </th></tr>
-<tr><td>apt-get update -y</td><</tr>
-<tr><td>apt-get upgrade -y</td><</tr>
+<tr><td>apt-get update -y</td></tr>
+<tr><td>apt-get upgrade -y</td></tr>
+<tr><th>If behind proxy server- add below listed proxy config to /etc/apt/apt.conf </th></tr>
+<tr><td>Acquire::http::proxy "http://username:password@domain.name.com:port/";</td></tr>
+<tr><td>Acquire::ftp::proxy "ftp://username:password@domain.name.com:port/";</td></tr>
+<tr><td>Acquire::https::proxy "https://username:password@domain.name.com:port/";</td></tr>
+<tr><td>Acquire::socks::proxy "socks://username:password@domain.name.com:port/";</td></tr>
 </table>
+
+
+
+
+
 
 
 ---
