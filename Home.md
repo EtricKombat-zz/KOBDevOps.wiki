@@ -12,6 +12,8 @@ please click on the picture for playback
 <tr><th>Commands : </th></tr>
 <tr><td>apt-get update -y</td></tr>
 <tr><td>apt-get upgrade -y</td></tr>
+<tr><td>git config --global user.name "username"</td></tr>
+<tr><td>git config --global user.email "email"</td></tr>
 <tr><th>If behind proxy server- add below listed proxy config to /etc/apt/apt.conf </th></tr>
 <tr><td>Acquire::http::proxy "http://username:password@domain.name.com:port/";</td></tr>
 <tr><td>Acquire::ftp::proxy "ftp://username:password@domain.name.com:port/";</td></tr>
@@ -22,14 +24,7 @@ please click on the picture for playback
 
 
 
-
-
-
 ---
-
-
-
-
 
 
 
