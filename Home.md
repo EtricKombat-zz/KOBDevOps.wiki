@@ -12,14 +12,25 @@ please click on the picture for playback
 <tr><th>Commands : </th></tr>
 <tr><td>apt-get update -y</td></tr>
 <tr><td>apt-get upgrade -y</td></tr>
+</table>
 
+<table>
 <tr><th>If behind proxy server- add below listed proxy config to /etc/apt/apt.conf </th></tr>
 <tr><td>Acquire::http::proxy "http://username:password@domain.name.com:port/";</td></tr>
 <tr><td>Acquire::ftp::proxy "ftp://username:password@domain.name.com:port/";</td></tr>
 <tr><td>Acquire::https::proxy "https://username:password@domain.name.com:port/";</td></tr>
 <tr><td>Acquire::socks::proxy "socks://username:password@domain.name.com:port/";</td></tr>
+<tr><th>Exporting Proxy Env variable</th></tr>
+<tr><td>export http_proxy=http://username:password@domain.name.com:port/</td></tr>
+<tr><td>export https_proxy=http://username:password@domain.name.com:port/</td></tr>
+<tr><td>export ftp_proxy=ftp://username:password@domain.name.com:port/</td></tr>
+<tr><td>export socks_proxy=socks://username:password@domain.name.com:port/</td></tr>
 </table>
 
+
+        
+        
+        
 
 
 
@@ -110,17 +121,25 @@ please click on the picture for playback
 <tr><td>docker --version</td><</tr>
 <tr><td>docker-compose --version</td><</tr>
 <tr><td>docker login</td><</tr>
+</table>
 
+<table>
 <tr><th>Docker behind proxy </th></tr>
-<tr><td>rm -rf /root/.docker/config.json</td><</tr>
-<tr><td>docker login</td><</tr>
 <tr><td>mkdir -p /etc/systemd/system/docker.service.d/</td></tr>
 <tr><td>touch /etc/systemd/system/docker.service.d/https-proxy.conf</td></tr>
-<tr><td>echo -e "[Service]\nEnvironment="HTTPS_PROXY=http://${uname}:${pword}@${prox}:${port}"">>/etc/systemd/system/docker.service.d/https-proxy.conf </td></tr>
+<tr><td>echo -e "[Service]\nEnvironment="HTTPS_PROXY=http://username:password@domain.name.com:port"">>/etc/systemd/system/docker.service.d/https-proxy.conf </td></tr>
+
+<tr><td>rm -rf /root/.docker/config.json</td><</tr>
+<tr><td>docker login</td><</tr>
+<tr><td>sed -i '$ d' /root/.docker/config.json</td><</tr>
+<tr><td>echo -e ",\n "\""proxies"\"": {\n\t "\""default"\"": {\n\t\t "\""httpProxy"\"": "\""http://${uname}:${pword}@${prox}:${port}"\"",\n\t\t "\""httpsProxy"\"": "\""https://${uname}:${pword}@${prox}:${port}"\"",\n\t\t "\""noProxy"\"": "\""localhost,127.0.0.0/8,*.local,host.docker.internal"\"" \n\t\t}\n\t}\n}">>/root/.docker/config.json
+root@blockchain-VirtualBox:~# cat /root/.docker/config.json</td><</tr>
 </table>
 
 
+ 
 
+	
         
 
 
