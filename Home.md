@@ -1,10 +1,10 @@
-# Automated Step
+# I) Automated Step
 
 ## QuickStart - Automated Script for Ubuntu 18.04
 please click on the picture 
 <tr><th><a href="https://github.com/EtricKombat/KOBDevOps/blob/master/KOB_Modularized"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/processing-automation.gif" width="100"/></a></th></tr>
 
-# Manuel Steps
+# II) Manuel Steps
 
 ## Ubuntu 18.04 LTS update / upgrade 
 please click on the picture for playback
