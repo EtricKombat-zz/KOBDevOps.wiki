@@ -12,8 +12,7 @@ please click on the picture for playback
 <tr><th>Commands : </th></tr>
 <tr><td>apt-get update -y</td></tr>
 <tr><td>apt-get upgrade -y</td></tr>
-<tr><td>git config --global user.name "username"</td></tr>
-<tr><td>git config --global user.email "email"</td></tr>
+
 <tr><th>If behind proxy server- add below listed proxy config to /etc/apt/apt.conf </th></tr>
 <tr><td>Acquire::http::proxy "http://username:password@domain.name.com:port/";</td></tr>
 <tr><td>Acquire::ftp::proxy "ftp://username:password@domain.name.com:port/";</td></tr>
@@ -41,6 +40,9 @@ please click on the picture for playback
  <tr><th>Commands : </th></tr>
  <tr><td>apt install git -y</td></tr>
  <tr><td>git --version</td></tr>
+ <tr><td>git config --global user.name "username"</td></tr>
+ <tr><td>git config --global user.email "email"</td></tr>
+
  <tr><th>If behind proxy server- run the below listed config commands </th></tr>
  <tr><td>git config --global http.proxy http://username:password@domain.name.com:port</td></tr>
  <tr><td>git config --global https.proxy http://username:password@domain.name.com:port</td></tr>
@@ -66,7 +68,7 @@ please click on the picture for playback
 
 <table>
  <tr><th>Commands : </th></tr>
- <tr><td>apt install software-properties-common -y</td><</tr>
+ <tr><td>apt install software-properties-common -y</td></tr>
  <tr><td>sudo -E add-apt-repository ppa:ubuntu-toolchain-r/ppa</td><</tr>
 <tr><td>apt install Python3.7 -y</td><</tr>
  </table>
@@ -107,9 +109,19 @@ please click on the picture for playback
 <tr><td>chmod +x /usr/local/bin/docker-compose</td><</tr>
 <tr><td>docker --version</td><</tr>
 <tr><td>docker-compose --version</td><</tr>
+<tr><td>docker login</td><</tr>
+
+<tr><th>Docker behind proxy </th></tr>
 <tr><td>rm -rf /root/.docker/config.json</td><</tr>
 <tr><td>docker login</td><</tr>
+<tr><td>mkdir -p /etc/systemd/system/docker.service.d/</td></tr>
+<tr><td>touch /etc/systemd/system/docker.service.d/https-proxy.conf</td></tr>
+<tr><td>echo -e "[Service]\nEnvironment="HTTPS_PROXY=http://${uname}:${pword}@${prox}:${port}"">>/etc/systemd/system/docker.service.d/https-proxy.conf </td></tr>
 </table>
+
+
+
+        
 
 
 ---
