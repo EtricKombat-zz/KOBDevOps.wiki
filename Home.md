@@ -1,4 +1,12 @@
-# Ubuntu 18.04 LTS update / upgrade 
+# Automated Step
+
+## QuickStart - Automated Script for Ubuntu 18.04
+please click on the picture for playback
+<tr><th><a href="https://github.com/EtricKombat/KOBDevOps/blob/master/KOB_Modularized"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/processing-automation.gif" width="300"/></a></th></tr>
+
+# Manuel Steps
+
+## Ubuntu 18.04 LTS update / upgrade 
 please click on the picture for playback
 
 <table>
@@ -38,7 +46,7 @@ please click on the picture for playback
 
 
 
-# Git Installation 
+## Git Installation 
 please click on the picture for playback
 
 <table>
@@ -69,7 +77,7 @@ please click on the picture for playback
 
 
 
-# Python Installation
+## Python Installation
 please click on the picture for playback
 
 <table>
@@ -92,7 +100,7 @@ please click on the picture for playback
 
 
 
-# Docker Installation 
+## Docker Installation 
 please click on the picture for playback
 
 <table>
@@ -151,7 +159,7 @@ please click on the picture for playback
 
 
 
-# NPM Installation 
+## NPM Installation 
 please click on the picture for playback
 
 <table>
@@ -189,7 +197,7 @@ please click on the picture for playback
 
 
 
-# VON network - Build 
+## VON network - Build 
 please click on the picture for playback
 
 <table>
@@ -214,7 +222,7 @@ please click on the picture for playback
 
 
 
-# KOB - Build 
+## KOB - Build 
 <table>
 <tr><th>KOB - Build </th><th>KOB - Build playback</th></tr>
 <tr><td><a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/KOB-Logo.jpeg" width="300"/></a>
