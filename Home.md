@@ -44,13 +44,19 @@ please click on the picture for playback
 
 <table>
  <tr><th>Commands : </th></tr>
- <tr><td>apt install git -y</td><</tr>
- <tr><td>git --version</td><</tr>
+ <tr><td>apt install git -y</td></tr>
+ <tr><td>git --version</td></tr>
+ <tr><th>If behind proxy server- run the below listed config commands </th></tr>
+ <tr><td>git config --global http.proxy http://username:password@domain.name.com:port</td></tr>
+ <tr><td>git config --global https.proxy http://username:password@domain.name.com:port</td></tr>
+ <tr><td>git config --global http.sslVerify false</td></tr>
+ <tr><td>apt install ca-certificates</td></tr>
+ <tr><td>git config --system http.sslcainfo /bin/curl-ca-bundle.crt</td></tr>
  </table>
 
 
----
 
+---
 
 
 
