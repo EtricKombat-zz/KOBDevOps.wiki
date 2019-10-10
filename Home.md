@@ -42,7 +42,7 @@ please click on the picture for playback
 please click on the picture for playback
 
 <table>
-<tr><th>Ubuntu Installation </th><th>Git Installation playback</th></tr>
+<tr><th>Git Installation </th><th>Git Installation playback</th></tr>
 <tr><td><a href="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/git.gif" width="300"/></a></td><td><a href="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w?autoplay=1"><img src="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w.png" width="300"/></a></td></tr>
 </table>
 
@@ -53,7 +53,8 @@ please click on the picture for playback
  <tr><td>git --version</td></tr>
  <tr><td>git config --global user.name "username"</td></tr>
  <tr><td>git config --global user.email "email"</td></tr>
-
+</table>
+<table>
  <tr><th>If behind proxy server- run the below listed config commands </th></tr>
  <tr><td>git config --global http.proxy http://username:password@domain.name.com:port</td></tr>
  <tr><td>git config --global https.proxy http://username:password@domain.name.com:port</td></tr>
