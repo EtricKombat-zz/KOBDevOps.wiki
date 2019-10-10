@@ -74,7 +74,7 @@ please click on the picture for playback
 
 <table>
 <tr><th>Python Installation </th><th>Python Installation playback</th></tr>
-<tr><td><a href="https://asciinema.org/a/N53bNXwq0auE79NOSSKaOf8a5?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/Python2.gif" width="300"/></a>
+<tr><td><a href="https://www.youtube.com/watch?v=gFMvYBC7PEg?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/Python2.gif" width="300"/></a>
 </td><td><a href="https://asciinema.org/a/N53bNXwq0auE79NOSSKaOf8a5?autoplay=1"><img src="https://asciinema.org/a/N53bNXwq0auE79NOSSKaOf8a5.png" width="300"/></a></td></tr>
 </table>
 
