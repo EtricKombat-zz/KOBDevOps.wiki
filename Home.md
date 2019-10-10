@@ -3,7 +3,7 @@ please click on the picture for playback
 
 <table>
 <tr><th>Ubuntu Installation </th><th>Ubuntu Update playback</th></tr>
-<tr><td><a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/Ubuntu_16.04_LTS_Starting.gif" width="300"/></a></td><td><a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=QbmRXJJKsvs?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/Ubuntu_16.04_LTS_Starting.gif" width="300"/></a></td><td><a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a></td></tr>
 </table>
 
 
@@ -97,7 +97,7 @@ please click on the picture for playback
 
 <table>
 <tr><th>Docker Installation </th><th>Docker Installation playback</th></tr>
-<tr><td><a href="https://asciinema.org/a/n9GJZd2QQ4aKK0bqXD5Q0eiOc?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/docker.gif" width="300"/></a>
+<tr><td><a href="https://www.youtube.com/watch?v=W7BvS942UZA?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/docker.gif" width="300"/></a>
 </td><td><a href="https://asciinema.org/a/n9GJZd2QQ4aKK0bqXD5Q0eiOc?autoplay=1"><img src="https://asciinema.org/a/n9GJZd2QQ4aKK0bqXD5Q0eiOc.png" width="300"/></a></td></tr>
 </table>
 
