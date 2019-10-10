@@ -3,7 +3,7 @@ please click on the picture for playback
 
 <table>
 <tr><th>Ubuntu Installation </th><th>Ubuntu Update playback</th></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=QbmRXJJKsvs?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/Ubuntu_16.04_LTS_Starting.gif" width="300"/></a></td><td><a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=ONXfL6evR0Q?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/Ubuntu_16.04_LTS_Starting.gif" width="300"/></a></td><td><a href="https://www.youtube.com/watch?v=QbmRXJJKsvs?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a></td></tr>
 </table>
 
 
@@ -43,7 +43,7 @@ please click on the picture for playback
 
 <table>
 <tr><th>Git Installation </th><th>Git Installation playback</th></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ZMgLZUYd8Cw?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/git.gif" width="300"/></a></td><td><a href="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w?autoplay=1"><img src="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w.png" width="300"/></a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=_Jmkvv_nKTE?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/git.gif" width="300"/></a></td><td><a href="https://www.youtube.com/watch?v=ZMgLZUYd8Cw?autoplay=1"><img src="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w.png" width="300"/></a></td></tr>
 </table>
 
 
@@ -74,8 +74,8 @@ please click on the picture for playback
 
 <table>
 <tr><th>Python Installation </th><th>Python Installation playback</th></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=gFMvYBC7PEg?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/Python2.gif" width="300"/></a>
-</td><td><a href="https://asciinema.org/a/N53bNXwq0auE79NOSSKaOf8a5?autoplay=1"><img src="https://asciinema.org/a/N53bNXwq0auE79NOSSKaOf8a5.png" width="300"/></a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=Y8Tko2YC5hA?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/Python2.gif" width="300"/></a>
+</td><td><a href="https://www.youtube.com/watch?v=gFMvYBC7PEg?autoplay=1"><img src="https://asciinema.org/a/N53bNXwq0auE79NOSSKaOf8a5.png" width="300"/></a></td></tr>
 </table>
 
 <table>
@@ -97,8 +97,8 @@ please click on the picture for playback
 
 <table>
 <tr><th>Docker Installation </th><th>Docker Installation playback</th></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=W7BvS942UZA?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/docker.gif" width="300"/></a>
-</td><td><a href="https://asciinema.org/a/n9GJZd2QQ4aKK0bqXD5Q0eiOc?autoplay=1"><img src="https://asciinema.org/a/n9GJZd2QQ4aKK0bqXD5Q0eiOc.png" width="300"/></a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=t9YuqwGYUUg?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/docker.gif" width="300"/></a>
+</td><td><a href="https://www.youtube.com/watch?v=W7BvS942UZA?autoplay=1"><img src="https://asciinema.org/a/n9GJZd2QQ4aKK0bqXD5Q0eiOc.png" width="300"/></a></td></tr>
 </table>
 
 <table>
@@ -156,9 +156,10 @@ please click on the picture for playback
 
 <table>
 <tr><th>NPM Installation </th><th>NPM Installation playback</th></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=3AEkoU6llqc?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/NPM.jpeg" width="300"/></a>
-</td><td><a href="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=ZNbFagCBlwo?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/NPM.jpeg" width="300"/></a>
+</td><td><a href="https://www.youtube.com/watch?v=3AEkoU6llqc?autoplay=1"><img src="https://asciinema.org/a/Hp3WiQj6CzV4Rl99dal8HnmM7.png" width="300"/></a></td></tr>
 </table>
+
 
 <table>
 <tr><th>NPM - Commands : </th></tr>
