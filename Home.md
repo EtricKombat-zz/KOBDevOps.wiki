@@ -53,7 +53,7 @@
  <tr><th>Commands : </th></tr>
  <tr><td>apt install software-properties-common -y</td></tr>
  <tr><td>sudo -E add-apt-repository ppa:ubuntu-toolchain-r/ppa</td></tr>
-<tr><td>apt install Python3.7 -y</td><</tr>
+<tr><td>apt install Python3.7 -y</td></tr>
  </table>
 
 ---
@@ -80,7 +80,7 @@
 <tr><th>Docker Compose - Commands : </th></tr>
 <tr><td>curl -L "https://github.com/docker/compose/releases/download/1.24.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose</td></tr>
 <tr><td>chmod +x /usr/local/bin/docker-compose</td></tr>
-<tr><td>docker --version</td><</tr>
+<tr><td>docker --version</td></tr>
 <tr><td>docker-compose --version</td></tr>
 <tr><td>docker login</td></tr>
 </table>
@@ -90,9 +90,9 @@
 <tr><td>mkdir -p /etc/systemd/system/docker.service.d/</td></tr>
 <tr><td>touch /etc/systemd/system/docker.service.d/https-proxy.conf</td></tr>
 <tr><td>echo -e "[Service]\nEnvironment="HTTPS_PROXY=http://username:password@domain.name.com:port"">>/etc/systemd/system/docker.service.d/https-proxy.conf </td></tr>
-<tr><td>rm -rf /root/.docker/config.json</td><</tr>
+<tr><td>rm -rf /root/.docker/config.json</td></tr>
 <tr><td>docker login</td><</tr>
-<tr><td>sed -i '$ d' /root/.docker/config.json</td><</tr>
+<tr><td>sed -i '$ d' /root/.docker/config.json</td></tr>
 <tr><td>echo -e ",\n "\""proxies"\"": {\n\t "\""default"\"": {\n\t\t "\""httpProxy"\"": "\""http://username:password@domain.name.com:port"\"",\n\t\t "\""httpsProxy"\"": "\""https://username:password@domain.name.com:port"\"",\n\t\t "\""noProxy"\"": "\""localhost,127.0.0.0/8,*.local,host.docker.internal"\"" \n\t\t}\n\t}\n}">>/root/.docker/config.json
 </td><</tr>
 </table>
