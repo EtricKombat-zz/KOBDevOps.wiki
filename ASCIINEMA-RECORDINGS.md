@@ -6,6 +6,10 @@ https://asciinema.org/a/jwvVyWBNspd869HMB9O3P7cUE
 # II) Video Liberary
 
 <table>
+
+<tr><th>ASCIINEMA Tool - Terminal Recorder </th><th>Ubuntu Installation</th></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=ONXfL6evR0Q?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/ascii_dog.gif" width="300"/></a></td><td><a href="https://www.youtube.com/watch?v=QbmRXJJKsvs?autoplay=1"><img src="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w.png" width="100"/></a></td></tr>
+
 <tr><th>Ubuntu 18.04 LTS</th><th>Ubuntu Installation</th></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ONXfL6evR0Q?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/Ubuntu_16.04_LTS_Starting.gif" width="100"/></a></td><td><a href="https://www.youtube.com/watch?v=QbmRXJJKsvs?autoplay=1"><img src="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w.png" width="100"/></a></td></tr>
 <tr><th>What is Git?</th><th>Git Installation playback</th></tr>
