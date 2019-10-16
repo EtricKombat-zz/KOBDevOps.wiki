@@ -64,7 +64,7 @@
 
 <table>
  <tr><th>Docker - Commands : </th></tr>
- <tr><td>sudo apt-get remove docker docker-engine docker-ce docker-ce-cli docker.io</td><</tr>
+ <tr><td>sudo apt-get remove docker docker-engine docker-ce docker-ce-cli docker.io</td></tr>
  <tr><td>apt-get update -y</td></tr>
 <tr><td>apt install docker.io</td></tr>
 <tr><td>systemctl start docker</td></tr>
@@ -72,10 +72,10 @@
  <tr><td>apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common -y</td></tr>
  <tr><td>curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -</td></tr>
  <tr><td>apt-key fingerprint 0EBFCD88</td></tr>
- <tr><td>lsb_release -cs</td><</tr>
- <tr><td>add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu  $(lsb_release -cs) stable"</td><</tr>
+ <tr><td>lsb_release -cs</td></tr>
+ <tr><td>add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu  $(lsb_release -cs) stable"</td<</tr>
  <tr><td>apt-get update -y</td></tr>
-<tr><td>apt-get install docker-ce docker-ce-cli containerd.io -y</td><</tr>
+<tr><td>apt-get install docker-ce docker-ce-cli containerd.io -y</td></tr>
 <tr><td>docker run hello-world</td></tr>
 <tr><th>Docker Compose - Commands : </th></tr>
 <tr><td>curl -L "https://github.com/docker/compose/releases/download/1.24.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose</td></tr>
