@@ -1,11 +1,11 @@
 # ASCIINEMA INSTALLATION
 
+<a href="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/cast/ASCIINEMA_PlayBackDemo.cast"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/2.gif" width="300"/></a>
+
+
 # Video library
 
 <table>
-
-
-
 <tr><th>ASCIINEMA Tool - Terminal Recorder </th><th>ASCIINEMA Installation PlayBack</th></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ONXfL6evR0Q?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/ascii_dog.gif" width="500"/></a></td><td><a href="https://asciinema.org/a/lINTd674GHou9ITp6j9LMruxD"><img src="https://asciinema.org/a/lINTd674GHou9ITp6j9LMruxD.png" width="500"/></a></td></tr>
 
