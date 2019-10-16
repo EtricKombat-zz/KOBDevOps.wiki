@@ -94,7 +94,7 @@
 <tr><td>docker login</td></tr>
 <tr><td>sed -i '$ d' /root/.docker/config.json</td></tr>
 <tr><td>echo -e ",\n "\""proxies"\"": {\n\t "\""default"\"": {\n\t\t "\""httpProxy"\"": "\""http://username:password@domain.name.com:port"\"",\n\t\t "\""httpsProxy"\"": "\""https://username:password@domain.name.com:port"\"",\n\t\t "\""noProxy"\"": "\""localhost,127.0.0.0/8,*.local,host.docker.internal"\"" \n\t\t}\n\t}\n}">>/root/.docker/config.json
-</td><</tr>
+</td></tr>
 </table>
 
 
@@ -155,6 +155,7 @@
 <tr><td>/home/KOB/TheOrgBook/docker/manage rm </td></tr>
 <tr><td>/home/KOB/TheOrgBook/docker/manage build</td></tr>
 </table>
+
 ---
 
 
