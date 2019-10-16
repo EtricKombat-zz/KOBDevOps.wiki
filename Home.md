@@ -1,6 +1,6 @@
 # I) Manuel Steps to setup KOB
 
-## Ubuntu 18.04 LTS update / upgrade 
+# Ubuntu 18.04 LTS update / upgrade 
 
 
 <table>
@@ -25,7 +25,7 @@
 
 ---
 
-## Git Installation 
+# Git Installation 
 
 <table>
  <tr><th>Commands : </th></tr>
@@ -47,7 +47,7 @@
 
 ---
 
-## Python Installation
+# Python Installation
 
 <table>
  <tr><th>Commands : </th></tr>
@@ -60,7 +60,7 @@
 
 
 
-## Docker Installation 
+# Docker Installation 
 
 <table>
  <tr><th>Docker - Commands : </th></tr>
@@ -101,8 +101,7 @@
 ---
 
 
-
-## NPM Installation 
+# NPM Installation 
 
 
 <table>
@@ -128,7 +127,7 @@
 
 ---
 
-## VON network - Build 
+# VON network - Build 
 
 <table>
 <tr><th>VON Network Build - Commands : </th></tr>
@@ -141,7 +140,7 @@
 </table>
 
 ---
-## KOB - Build 
+# KOB - Build 
 
 <table>
 <tr><th>KOB Build - Commands : </th></tr>
