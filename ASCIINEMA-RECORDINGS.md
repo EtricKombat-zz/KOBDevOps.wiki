@@ -1,14 +1,21 @@
 # ASCIINEMA INSTALLATION
 
-# Video Liberary
+# Video library
 
 <table>
 
+
+
 <tr><th>ASCIINEMA Tool - Terminal Recorder </th><th>ASCIINEMA Installation PlayBack</th></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ONXfL6evR0Q?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/ascii_dog.gif" width="300"/></a></td><td><a href="https://asciinema.org/a/lINTd674GHou9ITp6j9LMruxD"><img src="https://asciinema.org/a/lINTd674GHou9ITp6j9LMruxD.png" width="1500"/></a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=ONXfL6evR0Q?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/ascii_dog.gif" width="500"/></a></td><td><a href="https://asciinema.org/a/lINTd674GHou9ITp6j9LMruxD"><img src="https://asciinema.org/a/lINTd674GHou9ITp6j9LMruxD.png" width="500"/></a></td></tr>
+
+
+
 
 <tr><th>Ubuntu 18.04 LTS</th><th>Ubuntu Installation</th></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ONXfL6evR0Q?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/Ubuntu_16.04_LTS_Starting.gif" width="100"/></a></td><td><a href="https://www.youtube.com/watch?v=QbmRXJJKsvs?autoplay=1"><img src="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w.png" width="100"/></a></td></tr>
+
+
 <tr><th>What is Git?</th><th>Git Installation playback</th></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=_Jmkvv_nKTE?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/git.gif" width="100"/></a></td><td><a href="https://www.youtube.com/watch?v=ZMgLZUYd8Cw?autoplay=1"><img src="https://asciinema.org/a/BzDBQHxgTkSm5h4c57MDox62w.png" width="100"/></a></td></tr>
 <tr><th>What is Docker? </th><th>Docker Installation playback</th></tr>
