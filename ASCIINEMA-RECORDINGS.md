@@ -1,13 +1,10 @@
 # ASCIINEMA INSTALLATION
 
-https://asciinema.org/a/jwvVyWBNspd869HMB9O3P7cUE
-
----
-# II) Video Liberary
+# Video Liberary
 
 <table>
 
-<tr><th>ASCIINEMA Tool - Terminal Recorder </th><th>Ubuntu Installation</th></tr>
+<tr><th>ASCIINEMA Tool - Terminal Recorder </th><th>ASCIINEMA Installation PlayBack</th></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ONXfL6evR0Q?autoplay=1"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/ascii_dog.gif" width="300"/></a></td><td><a href="https://asciinema.org/a/lINTd674GHou9ITp6j9LMruxD"><img src="https://asciinema.org/a/lINTd674GHou9ITp6j9LMruxD.png" width="200"/></a></td></tr>
 
 <tr><th>Ubuntu 18.04 LTS</th><th>Ubuntu Installation</th></tr>
