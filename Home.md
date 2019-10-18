@@ -1,6 +1,5 @@
 Welcome to the KOBDevOps wiki!
 
-<a href="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/cast/ASCIINEMA_PlayBackDemo.cast"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/2.gif" width="200"/></a>
 
 <table>
 <tr><th>No:</th><th>Topic </th><th>Description</th></tr>
