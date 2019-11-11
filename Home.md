@@ -12,5 +12,5 @@ Welcome to the KOBDevOps wiki!
 <tr><td>4.</td><td><a href="https://github.com/EtricKombat/KOBDevOps/issues?q=is%3Aopen+is%3Aissue">Opened Issue</a></td><td>Collection of known issue</td></tr>
 <tr><td>5.</td><td><a href="https://github.com/EtricKombat/KOBDevOps/issues?q=is%3Aissue+is%3Aclosed">Closed Issue</a></td><td>Collection of known issue</td></tr>
 
-<tr><td>6.</td><td><a href="https://github.com/EtricKombat/KOBDevOps/wiki/Contact-us-------Contribute-with-us-!</a></td><td>Community meetup details</td></tr>
+<tr><td>6.</td><td><a href="https://github.com/EtricKombat/KOBDevOps/wiki/Contact-us-------Contribute-with-us-!"</a></td><td>Community meetup details</td></tr>
 </table>
