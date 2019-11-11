@@ -1,4 +1,4 @@
-## If you are interested to contribute for the same cause ,please find us through Listed options :
+### If you are interested to contribute for the same cause ,please find us through Listed options :
 
 
 
@@ -12,7 +12,7 @@
 
 
 
-# Tips/Videos for contributors- WATCH the expected behaviour
+### Tips/Videos for contributors- WATCH the expected behaviour
 
 <table>
 <tr><th>Youtube</th><th>Asciinema.org</th><th>Cast files</th></tr>
