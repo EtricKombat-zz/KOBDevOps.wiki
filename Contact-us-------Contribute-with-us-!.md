@@ -59,7 +59,7 @@
 <table>
 <tr><th>VON Installation </th><th>VON Installation playback</th></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=g19VNv3DAd0&t=6s"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/VON-Logo.png" width="180"/></a>
-</td><td><a href="https://asciinema.org/a/fNUJbkWiH5AtalMnfEo5mHDSX"><img src="https://asciinema.org/a/fNUJbkWiH5AtalMnfEo5mHDSX.png" width="100"/></a></td></tr>
+</td><td><a href="https://asciinema.org/a/UMu5Zyrsb6nZ5acOkkrVTaXp3"><img src="https://asciinema.org/a/UMu5Zyrsb6nZ5acOkkrVTaXp3.png" width="100"/></a></td></tr>
 </table>
 
 
