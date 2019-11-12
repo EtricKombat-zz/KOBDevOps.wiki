@@ -66,7 +66,8 @@
 <table>
 <tr><th>KOB - Build </th><th>KOB - Build playback</th></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=R5TB-goL3_o&t=51s"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/KOB-Logo-Dark.jpg.jpeg" width="180"/></a>
-</td><td><a href="https://asciinema.org/a/3oVI9VxseRXHCHLkEx8BR7Edx"><img src="https://asciinema.org/a/3oVI9VxseRXHCHLkEx8BR7Edx.png" width="100"/></a></td></tr>
+</td><td><a href="https://asciinema.org/a/JQXoOhugwIdNK08AZbiktw68y
+"><img src="https://asciinema.org/a/3oVI9VxseRXHCHLkEx8BR7Edx.png" width="100"/></a></td></tr>
 </table>
 
 
