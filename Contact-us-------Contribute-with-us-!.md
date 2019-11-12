@@ -23,37 +23,37 @@
 
 <table>
 <tr><th>Ubuntu 18.04 installation - youtube</th><th>KOB Ubuntu Commands</th></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=QbmRXJJKsvs&t=5s"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/Ubuntu_16.04_LTS_Starting.gif" width="180"/></a></td><td><a href="https://asciinema.org/a/A9CkbTz68Z178cElkWsUc3b45"><img src="https://asciinema.org/a/A9CkbTz68Z178cElkWsUc3b45.png" width="100"/></a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=QbmRXJJKsvs&t=5s"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/Ubuntu_16.04_LTS_Starting.gif" width="180"/></a></td><td><a href="https://asciinema.org/a/dvkCVX7Q2WakgiGBLQhJwwqYg"><img src="https://asciinema.org/a/dvkCVX7Q2WakgiGBLQhJwwqYg.png" width="100"/></a></td></tr>
 </table>
 
 <table>
 <tr><th>Git installation - youtube</th><th>KOB Git Commands</th></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ZMgLZUYd8Cw"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/git.gif" width="180"/></a></td><td><a href="https://asciinema.org/a/c7kyhrbH0UTdLp5kIQt4019F7"><img src="https://asciinema.org/a/c7kyhrbH0UTdLp5kIQt4019F7.png" width="100"/></a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=ZMgLZUYd8Cw"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/git.gif" width="180"/></a></td><td><a href="https://asciinema.org/a/tOTQ8iN3LDsCkMFQCEDetlbF4"><img src="https://asciinema.org/a/tOTQ8iN3LDsCkMFQCEDetlbF4.png" width="100"/></a></td></tr>
 </table>
 
 <table>
 <tr><th>Python installation - youtube</th><th>KOB Python Commands</th></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=uqiAvlL_7qY"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/Python2.gif" width="180"/></a></td><td><a href="https://asciinema.org/a/eEJPf7HvAuqUA2pDGYLSwOcVh"><img src="https://asciinema.org/a/eEJPf7HvAuqUA2pDGYLSwOcVh.png" width="100"/></a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=uqiAvlL_7qY"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/Python2.gif" width="180"/></a></td><td><a href="https://asciinema.org/a/lZcroDUme3b2SYyXsOTq9r2xV"><img src="https://asciinema.org/a/lZcroDUme3b2SYyXsOTq9r2xV.png" width="100"/></a></td></tr>
 </table>
 
 
 <table>
 <tr><th>Docker Installation - Youtube </th><th>KOB Docker Commands</th></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=W7BvS942UZA&t=1s"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/docker.gif" width="180"/></a>
-</td><td><a href="https://asciinema.org/a/dETEoH3PlVprCMKbOECJ5WTmS"><img src="https://asciinema.org/a/dETEoH3PlVprCMKbOECJ5WTmS.png" width="100"/></a></td></tr>
+</td><td><a href="https://asciinema.org/a/mqrHBn0xVdHehreJRsQRQF6y8"><img src="https://asciinema.org/a/mqrHBn0xVdHehreJRsQRQF6y8.png" width="100"/></a></td></tr>
 </table>
 
 
 <table>
 <tr><th>Docker Compose Installation - Youtube </th><th>KOB Docker Compose Commands</th></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Fc66mzA0DMs"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/dc.png" width="180"/></a>
-</td><td><a href="https://asciinema.org/a/CaMiEB4oF5jKTklsV0Jy5dSIp"><img src="https://asciinema.org/a/CaMiEB4oF5jKTklsV0Jy5dSIp.png" width="100"/></a></td></tr>
+</td><td><a href="https://asciinema.org/a/PrBmhsYFzjUzecfGXaef17nBc"><img src="https://asciinema.org/a/PrBmhsYFzjUzecfGXaef17nBc.png" width="100"/></a></td></tr>
 </table>
 
 <table>
 <tr><th> NPM Installation - Youtube</th><th>NPM Installation playback</th></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=K6QiSKy2zoM&t=468s"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/NPM.jpeg" width="180"/></a>
-</td><td><a href="https://asciinema.org/a/LVgJzmQeVe0meZ3ah0qmICzwO"><img src="https://asciinema.org/a/LVgJzmQeVe0meZ3ah0qmICzwO.png" width="100"/></a></td></tr>
+</td><td><a href="https://asciinema.org/a/z2pnEoxwl7zmp1UOlhGRwp7zM"><img src="https://asciinema.org/a/z2pnEoxwl7zmp1UOlhGRwp7zM.png" width="100"/></a></td></tr>
 </table>
 
 <table>
