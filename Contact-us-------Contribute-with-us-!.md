@@ -40,7 +40,7 @@
 <table>
 <tr><th>Docker Installation - Youtube </th><th>KOB Docker Commands</th></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=W7BvS942UZA&t=1s"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/docker.gif" width="180"/></a>
-</td><td><a href="https://asciinema.org/a/mqrHBn0xVdHehreJRsQRQF6y8"><img src="https://asciinema.org/a/mqrHBn0xVdHehreJRsQRQF6y8.png" width="100"/></a></td></tr>
+</td><td><a href="https://asciinema.org/a/mqrHBn0xVdHehreJRsQRQF6y8"><img src="https://asciinema.org/a/lZcroDUme3b2SYyXsOTq9r2xV.png" width="100"/></a></td></tr>
 </table>
 
 
@@ -53,7 +53,7 @@
 <table>
 <tr><th> NPM Installation - Youtube</th><th>NPM Installation playback</th></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=K6QiSKy2zoM&t=468s"><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/NPM.jpeg" width="180"/></a>
-</td><td><a href="https://asciinema.org/a/z2pnEoxwl7zmp1UOlhGRwp7zM"><img src="https://asciinema.org/a/z2pnEoxwl7zmp1UOlhGRwp7zM.png" width="100"/></a></td></tr>
+</td><td><a href="https://asciinema.org/a/z2pnEoxwl7zmp1UOlhGRwp7zM"><img src="https://asciinema.org/a/lZcroDUme3b2SYyXsOTq9r2xV.png" width="100"/></a></td></tr>
 </table>
 
 <table>
